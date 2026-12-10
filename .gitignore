@@ -1,0 +1,5 @@
+# Mac junk
+.DS_Store
+
+# Real database settings (copy config/db.example.php to config/db.php)
+config/db.php

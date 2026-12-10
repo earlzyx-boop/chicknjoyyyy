@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, "Segoe UI", sans-serif; background: #f6f3ee; color: #222; }
+.adm-bar { display: flex; gap: 24px; align-items: center; padding: 12px 24px; background: #b3141c; color: #fff; flex-wrap: wrap; }
+.adm-bar nav { display: flex; gap: 14px; flex: 1; flex-wrap: wrap; }
+.adm-bar a { color: #ffe9a8; text-decoration: none; }
+.adm-bar a.is-active { color: #fff; font-weight: 700; text-decoration: underline; }
+.adm-bar form { margin: 0; }
+.adm-bar button { background: #fff; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+.adm-main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.adm-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 28px; }
+.adm-card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.adm-card span { display: block; color: #666; font-size: 13px; }
+.adm-card strong { font-size: 26px; }
+.adm-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.adm-table th, .adm-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #eee; }
+.adm-table th { background: #faf6ee; font-size: 13px; }
+.adm-table input[type=number] { width: 90px; padding: 4px; }
+.adm-inline { display: flex; gap: 6px; margin: 0; }
+.adm-flash { padding: 10px 14px; border-radius: 8px; }
+.adm-flash--success { background: #e5f6e8; color: #1f6b2c; }
+.adm-flash--error { background: #fdeaea; color: #a3151b; }
+.adm-note { color: #666; }
+button { cursor: pointer; }
+
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #eee; }
+.badge--pending { background: #fff0c2; }
+.badge--preparing, .badge--out_for_delivery { background: #d9ecff; }
+.badge--delivered, .badge--stock-ok { background: #d8f3dc; }
+.badge--cancelled, .badge--stock-out { background: #fbd5d5; }
+.badge--stock-low { background: #ffe1b3; }
+.adm-warn { background: #fff4dc; border-left: 5px solid #e59a00; border-radius: 8px; padding: 12px 16px; margin-bottom: 24px; }
+.adm-warn ul { margin: 6px 0; padding-left: 20px; }
+.adm-barcell { width: 40%; }
+.adm-bar2 { display: block; height: 12px; background: #b3141c; border-radius: 6px; }
+.adm-table form { margin: 0; }
